@@ -1,0 +1,22 @@
+.itemListItem {
+  background-color: #f7f7f7;
+  padding: 9px 15px 9px 15px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.itemListItem:hover {
+  background-color: #dfdfdf;
+}
+
+.itemListItemSelected {
+  background-color: var(--primaryBlue);
+  padding: 9px 15px 9px 15px;
+  font-size: 18px;
+  color: #ffffff;
+  transition: background-color 0.3s ease;
+}
+
+.itemListItemSelected:hover {
+  background-color: #2d44ee;
+}

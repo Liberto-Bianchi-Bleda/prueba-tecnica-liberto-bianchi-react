@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+:root {
+  --backgroundColorPrimary: #a1c4fd;
+  --backgroundColorSecondary: #c2e9fb;
+  --primaryBlue: #324bff;
+  --primaryBlueHover: #485dff;
+}
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("./assets/fonts/Montserrat-Regular.ttf");
+  font-weight: 400;
+  font-style: normal;
+}
+
+html {
+  height: 100%;
+}
+
+body {
+  background: transparent
+    linear-gradient(
+      135deg,
+      var(--backgroundColorPrimary),
+      var(--backgroundColorSecondary)
+    );
+  color: var(--foreground);
+  font-family: "Montserrat";
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex-grow: 1;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}

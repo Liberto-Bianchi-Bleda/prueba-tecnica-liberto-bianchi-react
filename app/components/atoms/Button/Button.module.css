@@ -1,0 +1,56 @@
+.baseButton {
+  padding: 15px 30px;
+  border-radius: 50px;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.primaryButton {
+  background-color: var(--primaryBlue);
+  color: #ffffff;
+  padding: 15px 30px;
+  border: none;
+  border-radius: 50px;
+  min-width: 130px;
+  font-size: 16px;
+  height: 49px;
+}
+
+.primaryButton:hover {
+  background-color: #ffffff;
+  color: var(--primaryBlueHover);
+  border: 1px solid var(--primaryBlue);
+}
+
+.secondaryButton {
+  background-color: #ffffff;
+  color: var(--primaryBlue);
+  border: 1px solid var(--primaryBlue);
+  padding: 15px 30px;
+  border-radius: 50px;
+  min-width: 130px;
+  height: 49px;
+}
+
+.secondaryButton:hover {
+  background-color: var(--primaryBlue);
+  color: #ffffff;
+  border: 1px solid #ffffff;
+}
+
+.tertiaryButton {
+  background-color: #ffffff;
+  color: var(--primaryBlue);
+  border: 1px solid var(--primaryBlue);
+  padding: 15px 30px;
+  border-radius: 50px;
+  min-width: 130px;
+  height: 49px;
+}
+
+.tertiaryButton:hover {
+  background-color: #f0f0f0;
+}
