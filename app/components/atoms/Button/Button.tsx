@@ -1,6 +1,9 @@
 import Image, { StaticImageData } from "next/image";
 
-import { ButtonIcons, ButtonTypes } from "@/app/components/atoms/Button/Button";
+import {
+  ButtonIcons,
+  ButtonTypes,
+} from "@/app/components/atoms/Button/Button.types";
 import UndoIcon from "../../../assets/icons/UndoIcon.png";
 
 import styles from "./Button.module.css";

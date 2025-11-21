@@ -1,4 +1,4 @@
-import { TextElement } from "./Typography";
+import { TextElement } from "./Typography.types";
 
 interface TypographyProps {
   as?: TextElement;
